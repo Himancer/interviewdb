@@ -8,6 +8,8 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-sky)
 
+**🔗 Live demo: [interviewdb-two.vercel.app](https://interviewdb-two.vercel.app/)**
+
 Round-by-round interview breakdowns, the questions actually asked, and honest advice — written by the people who sat the interview. No login, no paywall. Every entry is a Markdown file contributed via pull request.
 
 > 📋 **The current entries are template entries** — clearly badged as such on the site. They show realistic round structures (OA → DSA rounds → Hiring Manager → HR) without inventing named-company specifics. Replace them with real experiences via PR.
